@@ -4,7 +4,7 @@ import ContactForm from './ContactForm';
 import ContactInfoPanel from './ContactInfoPanel';
 
 const ContactUs = () => {
-    const bannerContent = {
+    const bannerContent = { 
     subtitle: "",
     title: "CONTACT US",
     backgroundImage: "../../public/images/heading-bg.jpg"
